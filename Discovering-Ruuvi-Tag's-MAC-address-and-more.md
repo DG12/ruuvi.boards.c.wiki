@@ -1,5 +1,3 @@
-
-Dennis German edited this page on Apr 6, 2021 · [13 revisions](https://github.com/ruuvi/ruuvitag_fw/wiki/Discovering-Ruuvi-Tag's-MAC-address-and-more/_history)
 Bluetooth devices have a 48 bit identifier BD_ADDR displayed as xx:xx:xx:xx:xx:xx.
 
 These address can be either : RANDOM STATIC which have the most two significant bits on and therefore begin with C, D, E or F for example: C4:C1:A5:FB:6D:45 or PUBLIC addresses where the first 3 bytes are a company ID as assigned by IEEE for a fee. All company IDs are less than 3FFFFF which avoids conflict with RANDOM addresses.

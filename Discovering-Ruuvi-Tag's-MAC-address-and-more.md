@@ -10,9 +10,11 @@ As the BD_ADDR is generated in firmware it is possible to customize it to be a P
 
 Apps ruuvi.station for android and ruuvi.station.ios for iPhone will discover tags and allow you to add them.
 
-There is a great application that runs on a Mac at
+Ruuvi tags firmware versions 3.29.1 response to NFC read includes MAC address.
 
-https://github.com/balda/ruuvitag-discovery
+There is a great application that runs on a Mac at [Balda Ruuvi Discovery](https://github.com/balda/ruuvitag-discovery)
+
+
 
 If you already have ruuviCollector running you can list ALL the MAC address in the database using:
 
